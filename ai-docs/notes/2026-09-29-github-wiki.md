@@ -20,7 +20,7 @@ Pages: Home, Getting-Started, API-Reference, How-Markdown-Is-Retrieved (the beha
 
 ## Where the pages are
 
-`D:\m4bwa\Claude\Projects\Ai\stack-exchange-markdown-retriever.wiki` (a sibling of this clone, outside this repository), branch `master`, remote `origin` = `https://github.com/m4bwav/stack-exchange-markdown-retriever.wiki.git`. One markdown file per page, named as above with `.md`. Plain markdown links between pages (`[Recipes](Recipes)`), no wikilinks, LF line endings.
+`..\stack-exchange-markdown-retriever.wiki` (a sibling of this clone, outside this repository), branch `master`, remote `origin` = `https://github.com/m4bwav/stack-exchange-markdown-retriever.wiki.git`. One markdown file per page, named as above with `.md`. Plain markdown links between pages (`[Recipes](Recipes)`), no wikilinks, LF line endings.
 
 ## How it was published
 

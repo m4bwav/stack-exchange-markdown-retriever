@@ -11,7 +11,7 @@ summary: "the living plan for stack-exchange-markdown-retriever 2.0.0: survey, w
 
 # Modernization and v2.0.0 release plan: stack-exchange-markdown-retriever
 
-The fourth npm run of the package-modernize skill (C:\Users\m4bwa\.claude\skills\package-modernize: SKILL.md, references/npm.md, references/plan-skeleton.md) and the second on a package that makes network requests. Model: is-an-image-url 2.0.0 (a callback API on request with a CLI, moved to fetch with a Promise form; its `test/golden/` and plan). Evidence goes to [../log.md](../log.md); the survey is [../notes/2026-09-26-phase-0-survey-baseline-and-capture.md](../notes/2026-09-26-phase-0-survey-baseline-and-capture.md); the capture of the published 1.1.7 is `test/golden/1.1.7.json` (90 function cases and 20 CLI runs against `test/golden/fixture-server.cjs`, committed in 15475a7). The kickoff prompt with the maintainer's recommended rulings is `D:\m4bwa\Claude\Projects\Ai\package-modernization\prompts\2026-09-26-stack-exchange-markdown-retriever-kickoff.md`.
+The fourth npm run of the package-modernize skill (~\.claude\skills\package-modernize: SKILL.md, references/npm.md, references/plan-skeleton.md) and the second on a package that makes network requests. Model: is-an-image-url 2.0.0 (a callback API on request with a CLI, moved to fetch with a Promise form; its `test/golden/` and plan). Evidence goes to [../log.md](../log.md); the survey is [../notes/2026-09-26-phase-0-survey-baseline-and-capture.md](../notes/2026-09-26-phase-0-survey-baseline-and-capture.md); the capture of the published 1.1.7 is `test/golden/1.1.7.json` (90 function cases and 20 CLI runs against `test/golden/fixture-server.cjs`, committed in 15475a7). The kickoff prompt with the maintainer's recommended rulings is `..\package-modernization\prompts\2026-09-26-stack-exchange-markdown-retriever-kickoff.md`.
 
 ## Status
 
@@ -112,7 +112,7 @@ The callback form throws an Error when `options.entityId` is falsy (1.1.7's mess
 ## Phases
 
 ### Phase 0: survey and baseline (2026-09-26, no package code changed)
-- [x] Cloned to `D:\m4bwa\Claude\Projects\Ai\stack-exchange-markdown-retriever`; survey output in the survey note
+- [x] Cloned; survey output in the survey note
 - [x] Old build and tests run as they are: xo 0.25 crashes, ava's offline test 1/1, live tests not run; logged
 - [x] Golden capture from the published 1.1.7 committed under `test/golden/` with its script, `codec.cjs`, `fixture-server.cjs` and `fetch-probe.cjs` (commit 15475a7: the golden JSON, the script and the codec stay as they are from here on)
 - [x] everlast registered (mode repo, sync push); AGENTS.md, CLAUDE.md (the AGENTS.md import line), Copilot pointer
@@ -217,10 +217,10 @@ All closing happens in Phase 4, after the v2 merge and with alerts at 0. `{SHA}`
 
 ## Appendix: cleanup commands (all paths absolute)
 
-`D:\m4bwa\Claude\Projects\Ai\stack-exchange-markdown-retriever\ai-docs\notes\dispositions.tsv` is written in Phase 4 from the table above, then:
+`ai-docs\notes\dispositions.tsv` is written in Phase 4 from the table above, then:
 
 ```bash
-bash C:/Users/m4bwa/.claude/skills/package-modernize/scripts/post-merge-cleanup.sh m4bwav/stack-exchange-markdown-retriever <PR> D:/m4bwa/Claude/Projects/Ai/stack-exchange-markdown-retriever/ai-docs/notes/dispositions.tsv --ruleset-from m4bwav/get-title-at-url/24003504 --tag-ruleset
+bash ~/.claude/skills/package-modernize/scripts/post-merge-cleanup.sh m4bwav/stack-exchange-markdown-retriever <PR> ai-docs/notes/dispositions.tsv --ruleset-from m4bwav/get-title-at-url/24003504 --tag-ruleset
 ```
 
 ## Next single action

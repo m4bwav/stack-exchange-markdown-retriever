@@ -387,7 +387,7 @@ https://travis-ci.org/m4bwav/stack-exchange-markdown-retriever
 ## check-readme-images.mjs on the repository README (the tarball README gives the same 10 images and findings)
 
 ~~~text
-10 image(s) in D:/m4bwa/Claude/Projects/Ai/stack-exchange-markdown-retriever/README.md, checked for npm
+10 image(s) in README.md, checked for npm
 FIX  [npm package] https://nodei.co/npm/stack-exchange-markdown-retriever.png?downloads=true&downloadRank=true&stars=true
        - dead service (nodei.co (unmaintained)): replace with shields.io npm version and downloads badges
 ok   [NPM Version] https://img.shields.io/npm/v/stack-exchange-markdown-retriever.svg?branch=master
